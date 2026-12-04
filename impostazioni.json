@@ -26,7 +26,23 @@
             "tipo": "Sequenziale",
             "frizione_assistita": true
           },
-          "note": "Esempio: sostituisci questi valori con i tuoi."
+          "Pro": {
+            "Trasmissione Finale": 0,
+            "Ripartizione della Potenza": 0,
+            "Grip Anteriore": 0,
+            "Grip Posteriore": 0,
+            "Equilibrio Frenata": 0,
+            "Molle Anteriori": 0,
+            "Molle Posteriori": 0,
+            "Compressione Ammortizzaotri Anteriori": 0,
+            "Compressione Ammortizzatori Posteriori": 0,
+            "Estensione Ammortizzatori Anteriori": 0,
+            "Estensione Ammortizzatori Posteriori": 0,
+            "Barra Antirollio Anteriore": 0,
+            "Barra Antirollio Posteriore": 0,
+            "Campanatura Anteriore": 0,
+            "Campanatura Posteriore": 0
+          }
         }
       ]
     }
